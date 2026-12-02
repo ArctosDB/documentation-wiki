@@ -1,7 +1,7 @@
 ---
 title: Loans
 authors: Dusty L. McDonald
-date_updated: 2025-08-12
+date_updated: 2026-12-02
 ---
 
 Loans are [transcations]({% link _documentation/transactions.markdown %}) that document any use, touching, or removal of objects from a collection, temporary or permanent, including objects that are loaned with the intention of being destroyed or permanently transferred to another institution or collection, as well as the use of object information (data loan).
