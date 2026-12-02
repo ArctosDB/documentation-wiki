@@ -6,7 +6,7 @@ date_updated: 2025-08-12
 
 Loans are [transcations]({% link _documentation/transactions.markdown %}) that document any use, touching, or removal of objects from a collection, temporary or permanent, including objects that are loaned with the intention of being destroyed or permanently transferred to another institution or collection, as well as the use of object information (data loan).
 
-## Loan Fields
+## Table Loan
 
 ### transaction_id
 
@@ -50,6 +50,57 @@ Instructions to the borrower on such things as storage and return of the loaned 
 ### loan_description
 
 Free text.
+
+
+## Table Loan_Item
+
+Loan_item links loans to parts or records.
+
+
+### loan_item_id
+
+Primary key
+
+### transaction_id
+
+Foreign Key --> Loan
+
+### part_id
+
+Foreign Key --> [link text]({% link _documentation/parts.markdown %})
+
+Attaches part to loan; either part_id or cataloged_item_id is required.
+
+
+### cataloged_item_id
+
+Foreign Key --> [link text]({% link _documentation/catalog.markdown %})
+
+Attaches catalog record to loan; either part_id or cataloged_item_id is required.
+
+### reconciled_by_person_id
+
+
+Foreign Key --> [link text]({% link _documentation/agent.markdown %})  NOT NULL
+
+Person responsible for the intersection of the item/record and the loan
+
+
+### reconciled_date
+
+Datatype timestamp, NOT NULL; time at which item was added
+
+### item_descr
+
+Datatype text, NULL; description of the loan item
+
+### item_instructions
+
+Datatype text, NULL; any item-specific instructions
+
+### loan_item_remarks
+
+Datatype text, NULL; any item-specific remarks
 
 
 
