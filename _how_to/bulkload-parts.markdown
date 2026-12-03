@@ -11,7 +11,7 @@ redirect_from:
 
 [Parts Documentation]({% link _documentation/parts.markdown %})
 
-This document will walk through the steps for bulkloading parts and up to six of their associated attributes using the Part Bulkload Tool.
+This document will walk through the steps for bulkloading parts and up to ten of their associated attributes using the Part Bulkload Tool.
 
 ### Navigation: 
 [Manage -> Records -> Parts - Bulkload -> Load csv](https://arctos.database.museum/tools/BulkloadParts.cfm?action=ld)
