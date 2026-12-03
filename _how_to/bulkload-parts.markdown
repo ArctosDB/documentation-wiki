@@ -1,7 +1,7 @@
 ---
 title: Bulkload Parts
-authors: Teresa J. Mayfield-Meyer
-date_updated: 2023-03-14
+authors: Teresa J. Mayfield-Meyer, Hannah Appiah-Madson
+date_updated: 2026-12-03
 redirect_from:
   - /how_to/How-to-Bulkload-Parts.html
   - /how_to/How-to-Bulkload-Parts/
