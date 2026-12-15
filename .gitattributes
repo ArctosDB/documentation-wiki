@@ -1,0 +1,3 @@
+# Store and check out all text files with Unix (LF) line endings.
+# Git detects binary files (images, fonts) and leaves them alone.
+* text=auto eol=lf
