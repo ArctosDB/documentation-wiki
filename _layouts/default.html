@@ -5,7 +5,7 @@
 Layout: default
 Used by: _documentation/, _best_practices/, _how_to/ (see _config.yml defaults)
 Purpose: Standard content page with auto-generated ToC sidebar, draft banner,
-collection-aware title prefix, and page-meta footer.
+collection-aware title prefix, and page metadata block.
 {%- endcomment -%}
 
 {% include head.html %}
@@ -92,10 +92,11 @@ collection-aware title prefix, and page-meta footer.
       <h1>{{ page.title }}</h1>
       {% endif %}
 
+      <!-- Page metadata block: last updated date, contributors, GitHub and print links -->
+      {% include page-meta.html %}
+
       {{ content }}
 
-      <!-- Page footer: last updated date, contributors, GitHub and print links -->
-      {% include page-meta.html %}
     </article>
   </main>
 
