@@ -252,12 +252,13 @@ aside>#search-container.form {
 }
 
 
-// ── Page meta footer ──────────────────────────────────────────────────────────
-// Appears at the bottom of every content page via {% include page-meta.html %}.
+// ── Page meta ─────────────────────────────────────────────────────────────────
+// Appears below the title on every content page via {% include page-meta.html %}.
 // Two-column flex layout: icon column (fixed width) + text column.
 .page-meta {
   border-top: 1px solid $grey-color-light;
   margin-top: 2rem;
+  margin-bottom: 2rem;
   padding-top: 1rem;
   font-size: $small-font-size;
   color: $grey-color;

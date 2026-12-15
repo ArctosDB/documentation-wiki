@@ -67,21 +67,21 @@ Foreign Key --> Loan
 
 ### part_id
 
-Foreign Key --> [link text]({% link _documentation/parts.markdown %})
+Foreign Key --> [Part]({% link _documentation/parts.markdown %})
 
 Attaches part to loan; either part_id or cataloged_item_id is required.
 
 
 ### cataloged_item_id
 
-Foreign Key --> [link text]({% link _documentation/catalog.markdown %})
+Foreign Key --> [Catalog record]({% link _documentation/catalog.markdown %})
 
 Attaches catalog record to loan; either part_id or cataloged_item_id is required.
 
 ### reconciled_by_person_id
 
 
-Foreign Key --> [link text]({% link _documentation/agent.markdown %})  NOT NULL
+Foreign Key --> [Agent record]({% link _documentation/agent.markdown %})  NOT NULL
 
 Person responsible for the intersection of the item/record and the loan
 
